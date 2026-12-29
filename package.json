@@ -20,7 +20,7 @@
     "maplibre-gl": "6.11.2",
     "react": "19.3.0",
     "react-dom": "19.3.0",
-    "supercluster": "8.0.1"
+    "supercluster": "9.1.0"
   },
   "devDependencies": {
     "@types/lodash": "4.17.25",
